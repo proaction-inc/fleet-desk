@@ -12,7 +12,6 @@ import ArticleCard from "@/components/articles/ArticleCard";
 import ShareButtons from "@/components/articles/ShareButtons";
 import { SourceCirclesClickable } from "@/components/articles/SourcesModal";
 import ArticleSections from "@/components/articles/ArticleSections";
-import FollowUpChat from "@/components/articles/FollowUpChat";
 import Image from "next/image";
 import Link from "next/link";
 
@@ -214,9 +213,6 @@ export default async function ArticlePage({
           </div>
         </section>
       )}
-
-      {/* Follow-up chat */}
-      <FollowUpChat articleId={article.id} />
     </>
   );
 }
